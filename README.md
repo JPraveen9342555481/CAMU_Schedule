@@ -31,7 +31,7 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
-'''
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -79,7 +79,7 @@ Publish the website in the LocalHost.
 
 </body>
 </html>
-'''
+```
 
 
 
